@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pithiwat.github.io/sitemap.xml

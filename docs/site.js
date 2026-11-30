@@ -13,6 +13,18 @@
     "nav.pricing": "ราคา",
     "nav.faq": "คำถาม",
     "cta.download": "ดาวน์โหลดฟรี",
+    "changes.t": "อะไรเปลี่ยนไป",
+    "changes.d": "เทียบผลสแกนสองครั้ง ดูว่าโฟลเดอร์ไหนโตขึ้น อะไรใหม่ อะไรหายไป ทุกรายการที่ล้างมีป้ายปลอดภัยหรือควรดูก่อน พร้อมคำอธิบายสั้น ๆ",
+    "fix.t": "ซ่อม Windows",
+    "fix.d": "ซ่อมในคลิกเดียวพร้อมคำอธิบายง่าย ๆ: แคชไอคอน รีเซ็ต DNS และเน็ต เสียง Windows ดัชนีค้นหา และไฟล์ระบบ",
+    "tweaks.t": "ปรับแต่งที่ย้อนกลับได้",
+    "tweaks.d": "แสดงนามสกุลไฟล์ ปิดโฆษณาในเมนู Start และรหัสโฆษณา เอฟเฟกต์แบบเน้นความเร็ว และอื่น ๆ ทุกข้อกดย้อนกลับได้",
+    "monitor.t": "หน้าต่างดูการทำงาน",
+    "monitor.d": "หน้าต่างเล็ก ๆ ลอยอยู่บนสุด แสดง CPU หน่วยความจำ ดิสก์ และเน็ต ทำงานเฉพาะตอนที่คุณเปิดไว้",
+    "p.f5": "อะไรเปลี่ยนไป ซ่อม Windows ปรับแต่ง 3 ข้อ กฎล้างไฟล์ 1 กฎ",
+    "p.p6": "ซ่อมและปรับแต่งครบทุกข้อ หน้าต่างดูการทำงาน กฎล้างไฟล์ไม่จำกัด",
+    "cta.getStore": "ติดตั้งฟรีจาก Microsoft Store",
+    "cta.installer": "หรือดาวน์โหลดตัวติดตั้ง",
     "hero.eyebrow": "สำหรับ Windows 10 และ 11",
     "hero.title": "เครื่องเร็วขึ้น ที่ว่างเพิ่ม ในไม่กี่คลิก",
     "hero.lead": "Roomy คืนหน่วยความจำ เตรียมเครื่องเล่นเกม พักโปรแกรมเบื้องหลัง อัปเดตโปรแกรม และล้างไฟล์ขยะหลายกิกะไบต์อย่างปลอดภัย ทุกอย่างที่จะเปลี่ยน ถามก่อนเสมอ",
@@ -49,7 +61,7 @@
     "feat.title": "ครบทุกอย่างให้เครื่องเร็วและมีที่ว่าง",
     "feat.lead": "ความเร็ว พื้นที่ และความปลอดภัย ในแอปเดียวที่ใช้ง่าย Roomy บอกก่อนเสมอว่าแต่ละอย่างจะทำอะไร และไม่มีโปรแกรมค้างในเบื้องหลัง",
     "f1.t": "แผนที่พื้นที่",
-    "f1.d": "เห็นทั้งไดรฟ์เป็นกล่อง กล่องยิ่งใหญ่ยิ่งกินที่ คลิกเจาะลึกลงไปได้ทันที สแกนล้านไฟล์ในไม่กี่นาที",
+    "f1.d": "เห็นทั้งไดรฟ์เป็นกล่องหรือวงกลม ยิ่งใหญ่ยิ่งกินพื้นที่ คลิกเพื่อเจาะลึก สแกนล้านไฟล์ในไม่กี่วินาที",
     "f2.t": "ล้างแคชอย่างปลอดภัย",
     "f2.d": "Windows เบราว์เซอร์ การ์ดจอ แอป เกม และเครื่องมือนักพัฒนา ล้างเฉพาะที่สร้างใหม่ได้ และข้ามโปรแกรมที่เปิดอยู่",
     "f3.t": "ย้ายโฟลเดอร์ไปไดรฟ์อื่น",
@@ -133,12 +145,14 @@
     P.Checkout.open({ items: [{ priceId: PAD.prices[plan], quantity: 1 }], customData: { plan, lang }, settings: { locale: lang, displayMode: 'overlay', theme: 'light' } });
   }
   const META = {
-    th: { title: 'Roomy — ให้ Windows เร็วและมีที่ว่าง' },
-    en: { title: 'Roomy — Keep your Windows PC fast and roomy' },
+    th: { title: 'Roomy – โปรแกรมล้างเครื่อง ล้างแรม เพิ่มพื้นที่ไดรฟ์ C ฟรี สำหรับ Windows', desc: 'Roomy โปรแกรมล้างเครื่องฟรีสำหรับ Windows 10 และ 11: คืนแรมในคลิกเดียว โหมดเล่นเกม จัดการโปรแกรมเริ่มต้น ดูว่าอะไรกินพื้นที่ไดรฟ์ หาไฟล์ซ้ำ ล้างไฟล์ขยะ อัปเดตโปรแกรม ปลอดภัย ถามก่อนทุกครั้ง' },
+    en: { title: 'Roomy – Free PC Cleaner, RAM Booster & Disk Space Analyzer for Windows', desc: '' },
   };
   // English is the main language; Thai only when the visitor picks it (remembered)
   let lang = 'en';
   try { lang = localStorage.getItem('roomy.lang') === 'th' ? 'th' : 'en'; } catch { /* */ }
+  // ?lang=th / ?lang=en (links, search engines: the Thai page is indexed at /?lang=th) wins over the remembered choice
+  { const q = new URLSearchParams(location.search).get('lang'); if (q === 'th' || q === 'en') lang = q; }
   const nodes = [...document.querySelectorAll('[data-i18n]')];
   nodes.forEach((n) => { n.dataset.en = n.textContent; });
   const text = (k, node) => (lang === 'th' ? TH_TEXT[k] : node ? node.dataset.en : null) || (node ? node.dataset.en : '');
@@ -147,13 +161,14 @@
   function apply() {
     document.documentElement.lang = lang;
     document.title = META[lang].title;
+    { const d = document.querySelector('meta[name=description]'); if (d) { if (!d.dataset.en) d.dataset.en = d.content; d.content = META[lang].desc || d.dataset.en; } }
     nodes.forEach((n) => { n.textContent = text(n.dataset.i18n, n); });
     document.querySelectorAll('[data-price]').forEach((n) => { n.textContent = C.prices[lang][n.dataset.price] || ''; });
     document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.lang === lang));
     // buy buttons: Stripe -> the Worker's /buy; Paddle -> Paddle.js overlay here; nothing set up -> "coming soon"
     const shop = C.shopUrl && C.shopUrl.replace(/\/$/, '');
     const paddleReady = C.payment === 'paddle' && PAD.clientToken && shop;
-    const storeUrl = C.payment === 'store' && C.storeId ? `https://apps.microsoft.com/detail/${C.storeId}` : '';
+    const storeUrl = C.payment === 'store' && C.storeId && C.storeLive ? `https://apps.microsoft.com/detail/${C.storeId}` : '';
     document.querySelectorAll('.buy').forEach((b) => {
       if (C.payment === 'store') {           // Pro is bought inside Roomy from the Microsoft Store: the buttons open the Store page
         if (storeUrl) { b.href = storeUrl; b.target = '_blank'; b.rel = 'noopener'; b.onclick = null; b.textContent = tr('cta.store'); b.removeAttribute('aria-disabled'); }
@@ -167,8 +182,12 @@
     { const n = document.getElementById('payNote'); n.textContent = text('price.note', n) + (C.payment === 'store' ? ' · ' + tr('price.payStore') : shop ? ' · ' + tr(C.payment === 'paddle' ? 'price.payPaddle' : 'price.pay') : ''); }
     if (motion) motion.setLang(lang);
   }
-  document.querySelectorAll('.dl').forEach((a) => { a.href = C.downloadUrl; });
-  document.querySelectorAll('.lang button').forEach((b) => b.onclick = () => { lang = b.dataset.lang; try { localStorage.setItem('roomy.lang', lang); } catch { /* */ } apply(); });
+  // Download: the Microsoft Store once Roomy is live there (no SmartScreen warning, automatic updates, Pro), else the installer
+  const storePage = C.storeId && C.storeLive ? `https://apps.microsoft.com/detail/${C.storeId}?mode=direct` : '';
+  document.querySelectorAll('.dl').forEach((a) => { a.href = storePage || C.downloadUrl; if (storePage) { a.target = '_blank'; a.rel = 'noopener'; } });
+  document.querySelectorAll('.dl-alt').forEach((a) => { a.href = C.downloadUrl; a.hidden = !storePage; });
+  if (storePage) document.querySelectorAll('[data-i18n="cta.download"]').forEach((n) => { n.dataset.i18n = 'cta.getStore'; n.dataset.en = 'Get it free from Microsoft Store'; });
+  document.querySelectorAll('.lang button').forEach((b) => b.onclick = () => { lang = b.dataset.lang; try { history.replaceState(null, '', lang === 'th' ? '?lang=th' + location.hash : location.pathname + location.hash); } catch { /* */ } try { localStorage.setItem('roomy.lang', lang); } catch { /* */ } apply(); });
 
   const motion = RoomyMotion.mount(document.getElementById('motion'), { lang });
   RoomyMotion.instance = motion;                       // handy for seeking in the browser console

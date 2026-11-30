@@ -1,6 +1,6 @@
 // Roomy website settings — the only file to edit for prices, links and checkout.
 window.ROOMY_SITE = {
-  version: '1.0.0',
+  version: '1.1.2',
   // the newest installer (GitHub keeps this link pointing at the latest published release)
   downloadUrl: 'https://github.com/pithiwat/roomy/releases/latest',
   // Cloudflare Worker that sells Pro (worker/). Empty = buy buttons show "coming soon".
@@ -10,7 +10,10 @@ window.ROOMY_SITE = {
   // or 'paddle' (Paddle.js overlay; Paddle declined this product category, kept only for reference)
   payment: 'store',
   // Roomy in the Microsoft Store (Partner Center > Product identity > Store ID, e.g. 9NXXXXXXXXXX). Empty = buy buttons say "Coming soon".
-  storeId: '',
+  storeId: '9N3GJFD06TXN',
+  // true once Microsoft has certified Roomy and the Store page is live: every Download button then opens the Store
+  // (signed, updates itself, Pro is bought there) and a small "download the installer" link stays under the hero.
+  storeLive: true,
   // Paddle (Catalog > Products > Roomy Pro). Monthly and annual renew automatically; lifetime is one payment.
   // `environment` picks which set is used. Switch to 'production' once the live client-side token is filled in
   // (Developer tools > Authentication > Client-side tokens) and the Worker has PADDLE_ENV = "production".

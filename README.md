@@ -15,4 +15,4 @@ Roomy สแกนไดรฟ์ แสดงว่าอะไรกินพ�
 ดาวน์โหลดฟรี ทดลอง Pro ได้ 7 วัน — [เว็บไซต์](https://pithiwat.github.io/roomy/) · [ดาวน์โหลด](https://github.com/pithiwat/roomy/releases/latest)
 
 ---
-This repository holds the Roomy website and installers (current version 1.0.0). The source code is private.
+This repository holds the Roomy website and installers (current version 1.1.2). The source code is private.
